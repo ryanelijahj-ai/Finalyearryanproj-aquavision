@@ -1,0 +1,36 @@
+# Waste Classification System - Requirements
+# Install all dependencies: pip install -r requirements.txt
+
+# Core
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+qrcode>=7.4.0
+
+# GUI
+# tkinter is built-in with Python, no need to install
+# tkinter-menu>=0.1  # Not available on PyPI - commented out
+# For enhanced GUI (optional):
+# customtkinter>=5.2.0
+# PyQt6>=6.5.0
+
+# Web & API
+flask>=3.0.0
+requests>=2.31.0
+
+# Data & Visualization
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# IoT & Cloud
+# blynk-lib>=0.0.1  # For Blynk IoT (optional)
+
+# Model Export
+# onnx>=1.14.0
+# onnxruntime>=1.16.0
+
+# Development
+pytest>=7.4.0
+black>=23.0.0
+

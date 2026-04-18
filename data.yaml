@@ -1,0 +1,14 @@
+# Dataset root directory (relative to this file)
+path: dataset
+
+# Train & Validation images
+train: C:/Users/user/2025-2026 Projects/Development Projects/waste/Update/dataset/images/train
+val: C:/Users/user/2025-2026 Projects/Development Projects/waste/Update/dataset/images/val
+
+# Number of classes
+nc: 2
+
+# Class names
+names:
+  0: biodegradable
+  1: non_biodegradable
